@@ -1,12 +1,11 @@
-/* 1. Target the body to center the container */
 body {
     margin: 0;
     padding: 0;
     display: flex;
-    justify-content: center; /* Horizontal centering */
-    align-items: center;     /* Vertical centering */
-    min-height: 100vh;      /* Takes up 100% of the viewport height */
-    background-color: gray; /* Dark theme for a stock ticker */
+    justify-content: center;
+    align-items: center;    
+    min-height: 100vh;      
+    background-color: gray; 
 }
 
 .container {
